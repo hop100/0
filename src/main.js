@@ -41,7 +41,7 @@ function hostOk() {
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Gagal Memuat! Mulai Ulang Konsol Anda ...";
+    m.innerHTML = "REBOT ...";
     m.style.color = "#ff0000";
   }
 }

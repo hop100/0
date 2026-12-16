@@ -47,7 +47,7 @@ function hostFail() {
 }
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML ='<span style="color: #10e610;">GoldHEN Sudah Dimuat ...</span>';
+  if (m) m.innerHTML ='<span style="color: #10e610;">GoldHEN LODED ...</span>';
 }
 
 window.onerror = function (message, source, line, column, error) {

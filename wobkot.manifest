@@ -1,0 +1,17 @@
+CACHE MANIFEST 
+
+CACHE:
+style.css
+GoldHEN_v2.4b19.bin
+index.html
+logo.png
+src/kernel.js
+src/main.js
+src/misc.js
+src/userland.js
+src/worker.js
+src/ps4/afterglow.js
+src/ps4/impl.js
+
+NETWORK:
+*
